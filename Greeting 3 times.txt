@@ -1,0 +1,7 @@
+Greeting 3 times:
+
+START
+FOR count = 1 TO 3
+    OUTPUT "Hello!"
+END FOR
+END

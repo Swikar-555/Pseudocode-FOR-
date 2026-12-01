@@ -1,0 +1,10 @@
+Add the numbers from 1 to 5
+
+START
+total = 0
+FOR number = 1 TO 4
+    total = total + number
+END FOR
+
+OUTPUT total
+END

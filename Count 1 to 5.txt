@@ -1,0 +1,7 @@
+Count 1 to 5:
+
+START
+FOR number = 1 TO 5
+    OUTPUT number
+END FOR
+END
